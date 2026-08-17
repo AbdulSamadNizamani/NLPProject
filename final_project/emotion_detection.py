@@ -40,5 +40,3 @@ result = {
 } 
 
 return result
-# # text_object = NRCLex("I love this technology")
-# # print(text_object.affect_frequencies)
